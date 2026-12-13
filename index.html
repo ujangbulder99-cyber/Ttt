@@ -1,20 +1,160 @@
-<form id="rsvp-form">
-  <label>Nama Lengkap Tamu</label>
-  <input type="text" placeholder="Isi nama kamu" required>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pernikahan Ajeng & Tuko</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#0f2a22;color:#fff;text-align:center;overflow-x:hidden}
+.gold{color:#d4af37}
+.vibes{font-family:'Great Vibes',cursive}
+.serif{font-family:'Cormorant Garamond',serif}
+section{padding:60px 20px;max-width:800px;margin:auto}
+.card{background:rgba(255,255,255,.08);border:1px solid #d4af37;border-radius:20px;padding:30px 20px;margin:20px 0;backdrop-filter:blur(5px)}
+.btn{background:linear-gradient(45deg,#d4af37,#f5e08a);color:#0f2a22;padding:14px 28px;border-radius:30px;font-weight:600;text-decoration:none;display:inline-block;margin:10px;border:none;cursor:pointer}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #d4af37;background:#fff;color:#333;margin:8px 0;font-family:'Poppins'}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle at top,#1e4d3d,#0f2a22);padding:20px}
+.cover h1{font-size:58px;line-height:1.1}
+.count{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.count div{background:#d4af37;color:#0f2a22;padding:12px;border-radius:14px;min-width:70px}
+.count b{font-size:24px;display:block}
+.couple{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.couple .card{flex:1;min-width:260px}
+.photo{width:140px;height:140px;border-radius:50%;border:3px solid #d4af37;object-fit:cover;background:#d4af37;display:flex;align-items:center;justify-content:center;font-size:60px;color:#0f2a22;margin:auto}
+.divider{font-size:30px;color:#d4af37;margin:15px}
+.footer{font-size:13px;opacity:.7;padding-bottom:30px}
+</style>
+</head>
+<body>
 
-  <label>Konfirmasi Kehadiran</label>
-  <select required>
-    <option value="">Pilih...</option>
-    <option>Hadir</option>
-    <option>Berhalangan</option>
-    <option>Masih Ragu</option>
-  </select>
+<!-- COVER -->
+<div class="cover" id="cover">
+  <p class="gold">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p style="margin:15px 0;font-size:13px;letter-spacing:2px">UNDANGAN PERNIKAHAN</p>
+  <h1 class="vibes gold">Ajeng <span style="font-size:30px;color:#fff">&</span> Tuko</h1>
+  <p style="margin-top:10px">Senin, 13 Januari • Pukul 09.00 WIB</p>
+  <p>Kp. Bojong</p>
+  <div class="count" id="countdown">
+    <div><b id="d">00</b>Hari</div>
+    <div><b id="h">00</b>Jam</div>
+    <div><b id="m">00</b>Menit</div>
+    <div><b id="s">00</b>Detik</div>
+  </div>
+  <br>
+  <button class="btn" onclick="document.getElementById('isi').scrollIntoView({behavior:'smooth'});document.getElementById('musik').play()">💌 Buka Undangan</button>
+  <audio id="musik" loop><source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3"></audio>
+</div>
 
-  <label>Jumlah Tamu</label>
-  <input type="number" min="1" max="5" value="1">
+<div id="isi">
+<!-- AYAT -->
+<section>
+  <p class="gold">QS. Ar-Rum : 21</p>
+  <p class="serif" style="font-size:20px;line-height:1.6;margin-top:15px"><i>"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</i></p>
+  <p style="margin-top:15px;font-size:14px">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyempurnakan separuh agama kami dalam ikatan suci pernikahan.</p>
+</section>
 
-  <label>Ucapan / Doa Buat Pengantin</label>
-  <textarea placeholder="Tulis doa terbaikmu..."></textarea>
+<!-- MEMPELAI -->
+<section>
+  <h2 class="vibes gold" style="font-size:44px">Mempelai</h2>
+  <div class="couple">
+    <div class="card">
+      <div class="photo">A</div>
+      <h3 class="vibes gold" style="font-size:36px;margin-top:10px">Ajeng Putri</h3>
+      <p>Putri dari pasangan</p>
+      <p><b>Bapa Ujang</b><br>& <b>Ibu Iim</b></p>
+    </div>
+    <div class="card">
+      <div class="photo">T</div>
+      <h3 class="vibes gold" style="font-size:36px;margin-top:10px">Tuko</h3>
+      <p>Putra dari pasangan</p>
+      <p><b>Bapa Jenal</b><br>& <b>Ibu Icoh</b></p>
+    </div>
+  </div>
+  <div class="divider">❖</div>
+</section>
 
-  <button type="submit">Kirim Konfirmasi</button>
-</form>
+<!-- ACARA -->
+<section>
+  <h2 class="vibes gold" style="font-size:44px">Waktu & Tempat</h2>
+  <div class="card">
+    <p class="gold" style="letter-spacing:2px">AKAD NIKAH & RESEPSI</p>
+    <h3 class="serif" style="font-size:32px;margin:10px 0">Senin, 13 Januari</h3>
+    <p>Pukul 09.00 WIB - Selesai</p>
+    <p style="margin-top:10px"><b>Kp. Bojong</b></p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kp.+Bojong" target="_blank">📍 Lihat Google Maps</a>
+  </div>
+  <div class="card">
+    <h3 class="gold">Susunan Acara</h3>
+    <p style="line-height:2">09.00 - Akad Nikah<br>10.30 - Resepsi & Ramah Tamah<br>12.00 - Hiburan & Doa Bersama<br>14.00 - Penutup</p>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section>
+  <h2 class="vibes gold" style="font-size:44px">Galeri Kami</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div style="height:180px;background:linear-gradient(45deg,#d4af37,#1e4d3d);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:50px">🤍</div>
+    <div style="height:180px;background:linear-gradient(45deg,#1e4d3d,#d4af37);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:50px">🕌</div>
+    <div style="height:180px;background:linear-gradient(45deg,#d4af37,#1e4d3d);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:50px">💍</div>
+    <div style="height:180px;background:linear-gradient(45deg,#1e4d3d,#d4af37);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:50px">✨</div>
+  </div>
+  <p style="font-size:12px;margin-top:10px;opacity:.7">* Ganti emoji ini dengan foto prewedding Ajeng & Tuko</p>
+</section>
+
+<!-- RSVP -->
+<section>
+  <h2 class="vibes gold" style="font-size:44px">Konfirmasi Kehadiran</h2>
+  <div class="card" style="text-align:left">
+    <form onsubmit="alert('Terima kasih, konfirmasi kamu sudah terkirim!');return false;">
+      <label>Nama Lengkap</label>
+      <input type="text" placeholder="Nama kamu" required>
+      <label>Kehadiran</label>
+      <select required><option value="">Pilih...</option><option>Hadir, InsyaAllah</option><option>Berhalangan</option></select>
+      <label>Jumlah Tamu</label>
+      <input type="number" min="1" max="5" value="1">
+      <label>Doa Untuk Pengantin</label>
+      <textarea rows="3" placeholder="Barakallahu laka wa baraka alaika wa jama'a bainakuma fii khoir..."></textarea>
+      <button class="btn" style="width:100%">Kirim RSVP</button>
+    </form>
+  </div>
+</section>
+
+<!-- AMPLOP -->
+<section>
+  <h2 class="vibes gold" style="font-size:44px">Amplop Digital</h2>
+  <p style="font-size:14px">Doa restu Anda adalah hadiah terindah, namun jika berkenan memberi tanda kasih:</p>
+  <div class="card">
+    <p class="gold">BANK / DANA / GOPAY</p>
+    <p style="font-size:22px;margin:10px 0"><b>Atas Nama Ajeng Putri</b></p>
+    <p>No. Rekening : <b>1234567890</b></p>
+    <button class="btn" onclick="navigator.clipboard.writeText('1234567890');alert('Nomor rekening disalin!')">Salin Nomor</button>
+  </div>
+</section>
+
+<!-- PENUTUP -->
+<section>
+  <p class="serif" style="font-size:20px;line-height:1.6">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.</p>
+  <h2 class="vibes gold" style="font-size:42px;margin-top:20px">Ajeng & Tuko</h2>
+  <p style="margin-top:10px">Beserta Keluarga Besar</p>
+  <p style="margin-top:5px"><b>Keluarga Bapa Ujang & Ibu Iim</b><br><b>Keluarga Bapa Jenal & Ibu Icoh</b></p>
+  <p class="footer" style="margin-top:30px">Dibuat dengan penuh cinta • Undangan Digital Premium • Kp. Bojong</p>
+</section>
+</div>
+
+<script>
+// Countdown ke 13 Januari jam 9
+let target = new Date("Jan 13, 2026 09:00:00").getTime();
+setInterval(function(){
+  let now = new Date().getTime();
+  let diff = target - now;
+  if(diff<0) diff=0;
+  document.getElementById('d').innerText = Math.floor(diff/(1000*60*60*24));
+  document.getElementById('h').innerText = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  document.getElementById('m').innerText = Math.floor((diff%(1000*60*60))/(1000*60));
+  document.getElementById('s').innerText = Math.floor((diff%(1000*60))/1000);
+},1000);
+</script>
+</body>
+</html>
